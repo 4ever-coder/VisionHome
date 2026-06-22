@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:linear.app)",
+      "Bash(dir \"E:\\\\VisionHome\")"
+    ]
+  }
+}
